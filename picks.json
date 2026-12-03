@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "run_type": "full",
-  "generated": "2026-12-02T18:24:50.943746Z",
+  "generated": "2026-12-03T15:26:34.240898Z",
   "game_count": 0,
   "ev_pick_count": 0,
   "f1_confident_count": 0,
   "missing_books": [],
-  "locked": true,
+  "locked": false,
   "model": {
     "version": "v4.0",
     "data_sources": [
@@ -24,6 +24,5 @@
     "train_games": 33292
   },
   "picks": [],
-  "f1_picks": [],
-  "last_results_check": "2026-12-03T08:44:25.732301Z"
+  "f1_picks": []
 }
