@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "run_type": "full",
-  "generated": "2026-12-08T05:43:23.117370Z",
+  "generated": "2026-12-08T19:20:47.632508Z",
   "game_count": 0,
   "ev_pick_count": 0,
   "f1_confident_count": 0,
@@ -24,6 +24,5 @@
     "train_games": 33292
   },
   "picks": [],
-  "f1_picks": [],
-  "last_results_check": "2026-12-08T08:29:32.475033Z"
+  "f1_picks": []
 }
