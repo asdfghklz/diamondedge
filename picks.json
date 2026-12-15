@@ -1,12 +1,12 @@
 {
   "date": "2026-12-14",
   "run_type": "full",
-  "generated": "2026-12-14T10:56:40.772406Z",
+  "generated": "2026-12-15T03:16:05.606349Z",
   "game_count": 0,
   "ev_pick_count": 0,
   "f1_confident_count": 0,
   "missing_books": [],
-  "locked": false,
+  "locked": true,
   "model": {
     "version": "v4.0",
     "data_sources": [
